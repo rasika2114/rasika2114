@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hey there!
 
-<!--
-**rasika2114/rasika2114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a UI/UX enthusiast and web developer who enjoys creating clean, user-friendly digital experiences.
 
-Here are some ideas to get you started:
+💻 I work on web development projects  
+🎨 I love designing intuitive and aesthetic interfaces  
+🚀 I also explore projects across different fields to keep learning and growing  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌱 Currently
+- Improving my UI/UX design skills  
+- Building web projects  
+- Exploring new technologies  
+
+---
+
+### ✨ Goal
+To design and build meaningful, user-centered experiences
+
+---
+
+Thanks for visiting my profile! 😊
